@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LIC Agent - Bhagalpur</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+}
+header{
+background:#0b3d91;
+color:white;
+padding:20px;
+text-align:center;
+}
+section{
+padding:40px;
+text-align:center;
+}
+form{
+max-width:400px;
+margin:auto;
+}
+input, textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+button{
+padding:12px;
+width:100%;
+background:#0b3d91;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Professional LIC Agent</h1>
+<p>Bhagalpur, Bihar</p>
+</header>
+
+<section>
+<h2>Contact Me</h2>
+
+<form onsubmit="sendToWhatsApp(); return false;">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="mobile" placeholder="Your Mobile Number" required>
+<textarea id="message" rows="4" placeholder="Your Message"></textarea>
+<button type="submit">Send on WhatsApp</button>
+</form>
+
+</section>
+
+<a href="https://wa.me/917970701607" class="whatsapp" target="_blank">
+WhatsApp
+</a>
+
+<script>
+function sendToWhatsApp(){
+var name = document.getElementById("name").value;
+var mobile = document.getElementById("mobile").value;
+var message = document.getElementById("message").value;
+
+var whatsappNumber = "917970701607";
+
+var url = "https://wa.me/" + whatsappNumber + "?text="
++ "Name: " + name + "%0a"
++ "Mobile: " + mobile + "%0a"
++ "Message: " + message;
+
+window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
